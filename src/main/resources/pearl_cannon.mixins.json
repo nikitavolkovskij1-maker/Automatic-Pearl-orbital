@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.nikita.pearlcannon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FishingBobberEntityMixin",
+    "FishingRodItemMixin",
+    "AnvilScreenHandlerMixin",
+    "EnderPearlEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
